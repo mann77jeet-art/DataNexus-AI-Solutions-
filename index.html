@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>DataNexus Solutions — Business · Data · AI · Automation</title>
+<meta name="description" content="DataNexus Solutions transforms business data into smart decisions — MIS, analytics, AI automation and digital transformation for manufacturing and logistics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="brand">
+      <span class="brand-mark">DN</span>
+      <span class="brand-name">DataNexus <em>Solutions</em></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#ai">AI</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#process">Process</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact" class="nav-cta">Start a Project</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <canvas id="constellation"></canvas>
+  <div class="hero-vignette"></div>
+  <div class="hero-inner">
+    <div class="eyebrow"><span class="dot"></span>Business · Data · AI · Automation · Digital Transformation</div>
+    <h1 class="hero-title">Transforming business<br><span class="grad-text">data</span> into smart <span class="grad-text">decisions.</span></h1>
+    <p class="hero-sub">We design the systems manufacturers and operators run on — from shop-floor MIS to AI agents that brief your leadership every morning. Built by people who have lived inside the data, not just consulted on it.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-primary">Start a Project</a>
+      <a href="#portfolio" class="btn btn-ghost">View Our Work</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num" data-count="15000">0</span><span class="stat-label">rows of production data engineered per system</span></div>
+      <div class="stat"><span class="stat-num" data-count="2">0</span><span class="stat-label">mill-scale operations unified into one dashboard</span></div>
+      <div class="stat"><span class="stat-num" data-count="100">0</span><span class="stat-label">% mobile-ready, boardroom-ready delivery</span></div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span></span>Scroll</div>
+</section>
+
+<!-- ABOUT / VISION / MISSION -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow-sm">01 — Who we are</span>
+      <h2>We build the nervous system<br>of modern operations.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-copy">
+        <p>DataNexus Solutions is a data, AI and digital transformation consultancy for manufacturing, logistics and operations-heavy businesses. We started from the production floor, not a boardroom slide deck — which means what we build actually survives contact with a live shift.</p>
+        <p>Every dashboard, automation and AI agent we ship is designed to be used by the person filling it in at 6 AM and read by the person deciding on it at 9 PM.</p>
+      </div>
+      <div class="pillar-cards">
+        <div class="glass-card pillar" data-tilt>
+          <span class="pillar-tag">Vision</span>
+          <h3>A world where every business decision is data-backed, in real time.</h3>
+        </div>
+        <div class="glass-card pillar" data-tilt>
+          <span class="pillar-tag">Mission</span>
+          <h3>To give operators the same clarity of information that enterprise giants pay millions for — built lean, fast, and specific to their floor.</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CORE SERVICES -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow-sm">02 — Core services</span>
+      <h2>One partner, every layer<br>of the stack.</h2>
+      <p class="section-sub">From the raw material entry on the shop floor to the AI brief on your phone — we cover the full chain.</p>
+    </div>
+    <div class="services-grid" id="servicesGrid">
+      <!-- injected by script.js -->
+    </div>
+  </div>
+</section>
+
+<!-- AI HIGHLIGHT -->
+<section class="section ai-section" id="ai">
+  <div class="ai-glow"></div>
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow-sm">03 — Artificial Intelligence</span>
+      <h2>Where DataNexus goes<br>furthest.</h2>
+      <p class="section-sub">We don't bolt a chatbot onto your business. We build agentic systems that read your data, reason over it, and act — inside the tools you already use.</p>
+    </div>
+    <div class="ai-capability-grid" id="aiGrid"></div>
+
+    <div class="flagship glass-card" data-tilt>
+      <div class="flagship-head">
+        <span class="flagship-badge">Flagship Service</span>
+        <h3>DataNexus AI Insights<span class="tm">™</span></h3>
+        <p>An always-on analyst that reads your production, dispatch and inventory data every day and writes the executive brief before your leadership asks for it.</p>
+      </div>
+      <div class="flagship-panel">
+        <div class="panel-head">
+          <span class="panel-dot red"></span><span class="panel-dot yellow"></span><span class="panel-dot green"></span>
+          <span class="panel-title">insights.exe — daily briefing</span>
+        </div>
+        <div class="panel-body" id="aiPanelBody">
+          <div class="panel-line typing" data-text="> Analyzing Mill 1 / Mill 2 production data..."></div>
+        </div>
+      </div>
+      <div class="flagship-tags" id="flagshipTags"></div>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="section industries">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow-sm">04 — Industries we serve</span>
+      <h2>Built on the floor, not for it.</h2>
+    </div>
+    <div class="industries-row" id="industriesRow"></div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section why">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow-sm">05 — Why DataNexus</span>
+      <h2>Consultants talk about<br>your data. We live in it.</h2>
+    </div>
+    <div class="why-grid" id="whyGrid"></div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section process" id="process">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow-sm">06 — How we work</span>
+      <h2>A process built to ship,<br>not to stall in slides.</h2>
+    </div>
+    <div class="process-rail" id="processRail"></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="section portfolio" id="portfolio">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow-sm">07 — Selected work</span>
+      <h2>Systems currently running<br>live operations.</h2>
+      <p class="section-sub">A sample of what we've shipped — real tools, in daily use, not concept mockups.</p>
+    </div>
+    <div class="portfolio-grid" id="portfolioGrid"></div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section class="section stack" id="stack">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow-sm">08 — Technology</span>
+      <h2>The tools behind the polish.</h2>
+    </div>
+    <div class="stack-marquee">
+      <div class="stack-track" id="stackTrack"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FUTURE VISION -->
+<section class="section future">
+  <div class="future-bg"></div>
+  <div class="container">
+    <div class="future-content">
+      <span class="eyebrow-sm">09 — What's next</span>
+      <h2>The factory floor is becoming<br>an <span class="grad-text">interface.</span></h2>
+      <p>We're building toward a future where every mill, warehouse and dispatch bay has an AI counterpart — one that watches, learns, and speaks up before a problem reaches your desk. That future is already running in early form inside our own AI Insights engine.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="contact-card glass-card">
+      <div class="contact-copy">
+        <span class="eyebrow-sm">10 — Get in touch</span>
+        <h2>Let's put your data<br>to work.</h2>
+        <p>Tell us what you're running — a mill, a warehouse, a fleet — and we'll tell you exactly what we'd build first.</p>
+        <div class="contact-links">
+          <a href="mailto:mann77jeet@gmail.com" class="contact-link">
+            <span class="clabel">Email</span><span class="cval">mann77jeet@gmail.com</span>
+          </a>
+          <a href="tel:+917319848808" class="contact-link">
+            <span class="clabel">Call / WhatsApp</span><span class="cval">+91 73198 48808</span>
+          </a>
+          <div class="contact-link">
+            <span class="clabel">Based in</span><span class="cval">India</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="field">
+          <input type="text" name="name" required placeholder=" ">
+          <label>Your name</label>
+        </div>
+        <div class="field">
+          <input type="text" name="company" placeholder=" ">
+          <label>Company</label>
+        </div>
+        <div class="field">
+          <input type="email" name="email" required placeholder=" ">
+          <label>Email</label>
+        </div>
+        <div class="field">
+          <textarea name="message" rows="3" placeholder=" "></textarea>
+          <label>What are you looking to build?</label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark">DN</span>
+      <span class="brand-name">DataNexus <em>Solutions</em></span>
+      <p>Business · Data · AI · Automation · Digital Transformation</p>
+    </div>
+    <div class="footer-cols" id="footerCols"></div>
+  </div>
+  <div class="footer-bottom container">
+    <span>&copy; 2026 DataNexus Solutions. All rights reserved.</span>
+    <span>Designed &amp; engineered in Jamshedpur.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
